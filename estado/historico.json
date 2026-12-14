@@ -3138,7 +3138,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-12-story-umbi-v1-1-KE5AwKo7SjSowCid63s8W2tdRiInaG.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3159,7 +3159,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-12-story-v1-1-h16TSg1mfmrHUfshUhzQF43yQmMsXh.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3177,6 +3177,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-12-story-v1-1-Idtt7jVoTR4WaGimPwL0EVgCynEZGx.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-13-story-umbi",
+    "data": "2026-12-13",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Perder a chance de um contato simples com a carteira. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Passei o inverno todo encostado atrás da porta. Igualzinho teu cliente da carteira.",
+    "post": {
+      "frase": "Passei o inverno todo encostado atrás da porta. Igualzinho teu cliente da carteira.",
+      "detalhe": "E olha que eu nem pedia muito: um 'oi, tudo certo por aí?' já me abria todinho. Ele também.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-13-story-umbi-v1-1-Qp9H9pWPK0tcj0qKcQVCdZC8mQX6xa.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-13-story",
+    "data": "2026-12-13",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Registrar o que foi combinado logo depois da reunião. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Valendo, sem colar: o que ficou combinado na sua penúltima reunião?",
+    "post": {
+      "frase": "Valendo, sem colar: o que ficou combinado na sua penúltima reunião?",
+      "detalhe": "Se veio 'acho que era...', a maré levou um pedaço. Na saída, me manda um áudio e eu preparo a tarefa.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-13-story-v1-1-HFkdcvSywqiohuAJWgouhoagCZvSxa.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-13-story",
+    "data": "2026-12-13",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Sistema pronto que obriga a empresa a mudar o próprio processo. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Papo reto: nos incomoda ver a equipe largar um jeito que funciona para caber no sistema.",
+    "post": {
+      "frase": "Papo reto: nos incomoda ver a equipe largar um jeito que funciona para caber no sistema.",
+      "detalhe": "Por isso nosso primeiro passo é sempre conversar e entender como a sua empresa já trabalha."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-13-story-v1-1-MSVXL7AmnJ6B6pMd3RpFYDaC3SHesE.jpg"
     ],
     "legenda": "",
     "status": "pendente"
