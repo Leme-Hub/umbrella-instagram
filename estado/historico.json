@@ -3321,7 +3321,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-16-story-umbi-v1-1-Xw4gqOfmrJf20VJSkuGJ0oNMjwcI3h.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3342,7 +3342,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-16-story-v1-1-8pnVgfb0amzpFmRxg6XaQWcXe0G5Vq.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3360,6 +3360,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-16-story-v1-1-TX9vKlQs8SjdchiTtXig0kQhzTIUx5.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-17-story-umbi",
+    "data": "2026-12-17",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Documentos de cliente espalhados pelo celular. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Mania de corretor: mandar o CPF do cliente pra si mesmo no WhatsApp e nunca mais achar.",
+    "post": {
+      "frase": "Mania de corretor: mandar o CPF do cliente pra si mesmo no WhatsApp e nunca mais achar.",
+      "detalhe": "Manda pra mim e pede pra anexar. Depois do Confirmar, vai pra ficha do cliente e para de se esconder.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-17-story-umbi-v1-1-Mp2W0HbtSTuJJF6AOaRrYmKgIkpW9A.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-17-story",
+    "data": "2026-12-17",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Indicações recebidas que se perdem antes do primeiro contato. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Sábado, 16h10, no aniversário do sobrinho: três indicações anotadas na mão, de caneta.",
+    "post": {
+      "frase": "Sábado, 16h10, no aniversário do sobrinho: três indicações anotadas na mão, de caneta.",
+      "detalhe": "Segunda, 9h: mão lavada, nomes no mar. Manda num áudio só que eu preparo tudo pra você confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-17-story-v1-1-eEnwSGtPwrGx7r7fqZqjBDVoJG4Ufe.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-17-story",
+    "data": "2026-12-17",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Clube de benefícios ou associação controlando sócios na mão. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Mania de associação: só liberar o sócio na portaria depois do áudio do tesoureiro.",
+    "post": {
+      "frase": "Mania de associação: só liberar o sócio na portaria depois do áudio do tesoureiro.",
+      "detalhe": "E se o tesoureiro estiver dirigindo, a fila da portaria espera junto com ele."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-17-story-v1-1-IWfA5U3trCSetuJHbwl8LTsH9TXqUJ.jpg"
     ],
     "legenda": "",
     "status": "pendente"
