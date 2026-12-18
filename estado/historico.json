@@ -3382,7 +3382,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-17-story-umbi-v1-1-Mp2W0HbtSTuJJF6AOaRrYmKgIkpW9A.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3403,7 +3403,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-17-story-v1-1-eEnwSGtPwrGx7r7fqZqjBDVoJG4Ufe.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3421,6 +3421,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-17-story-v1-1-IWfA5U3trCSetuJHbwl8LTsH9TXqUJ.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-18-story-umbi",
+    "data": "2026-12-18",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Registrar o que foi combinado logo depois da reunião. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Responde rápido: o que ficou combinado na reunião de ontem às 15h? Vale de memória.",
+    "post": {
+      "frase": "Responde rápido: o que ficou combinado na reunião de ontem às 15h? Vale de memória.",
+      "detalhe": "Travou no 'acho que era quinta'? Próxima vez me manda um áudio ainda no carro. Eu preparo, você confirma.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-18-story-umbi-v1-1-DRq7gPTWTB5erj4ToXBLSqw2Qmqgqj.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-18-story",
+    "data": "2026-12-18",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Áudio de cinco minutos do cliente. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Quem nunca ouviu áudio de cinco minutos no 2x e, mesmo assim, voltou tudo pro começo?",
+    "post": {
+      "frase": "Quem nunca ouviu áudio de cinco minutos no 2x e, mesmo assim, voltou tudo pro começo?",
+      "detalhe": "O porto mesmo só aparece no último segundo, logo depois do 'enfim, era só isso'.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-18-story-v1-1-FYnbvv41UVT4FoIqLHXr9jYxnYop8j.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-18-story",
+    "data": "2026-12-18",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: A operação inteira presa em planilhas que só uma pessoa entende. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Se quem cuida da planilha sair de férias amanhã, quem consegue tocar a operação?",
+    "post": {
+      "frase": "Se quem cuida da planilha sair de férias amanhã, quem consegue tocar a operação?",
+      "detalhe": "Responde aí de cabeça. Se demorou para achar um nome, vale olhar para isso com calma."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-18-story-v1-1-3KisE9WiNyC9UDIMWldZfNawFUJoyb.jpg"
     ],
     "legenda": "",
     "status": "pendente"
