@@ -3485,5 +3485,66 @@
     ],
     "legenda": "",
     "status": "expirado"
+  },
+  {
+    "id": "2026-12-20-story-umbi",
+    "data": "2026-12-20",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Clientes com parcela em atraso que ninguém acompanha de perto. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Confesso: já fingi que não vi a lista de atrasos. Ela fingiu que ia sumir sozinha.",
+    "post": {
+      "frase": "Confesso: já fingi que não vi a lista de atrasos. Ela fingiu que ia sumir sozinha.",
+      "detalhe": "Hoje mando todo mundo de uma vez pro funil, escolho a etapa e ninguém duplica. Fim do teatro.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-20-story-umbi-v1-1-NHD5RbdLdFGypF1Zmb7UDkRQGGLE45.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-20-story",
+    "data": "2026-12-20",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Reunião que podia ter sido uma mensagem. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Enquete de convés: qual foi sua última reunião de uma hora que cabia num 'ok, combinado'?",
+    "post": {
+      "frase": "Enquete de convés: qual foi sua última reunião de uma hora que cabia num 'ok, combinado'?",
+      "detalhe": "Daqui do leme eu aposto: teve café, slide e, no fim, alguém soltou um 'depois te mando por mensagem'.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-20-story-v1-1-luJ5exAjcHm4XfX9rsNfpuy229Augs.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-20-story",
+    "data": "2026-12-20",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Correr atrás de cliente para cobrar mensalidade todo mês. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Confissão: achamos que ninguém abriu a empresa para passar o mês cobrando mensalidade.",
+    "post": {
+      "frase": "Confissão: achamos que ninguém abriu a empresa para passar o mês cobrando mensalidade.",
+      "detalhe": "Na Gestão da Leme Hub, os lembretes antes e depois do vencimento saem sozinhos."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-20-story-v1-1-hZoj5mHh0o8P0hjO1fdKoeCoeTrUYv.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
   }
 ]
