@@ -3504,7 +3504,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-20-story-umbi-v1-1-NHD5RbdLdFGypF1Zmb7UDkRQGGLE45.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3525,7 +3525,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-20-story-v1-1-luJ5exAjcHm4XfX9rsNfpuy229Augs.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3543,6 +3543,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-20-story-v1-1-hZoj5mHh0o8P0hjO1fdKoeCoeTrUYv.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-21-story-umbi",
+    "data": "2026-12-21",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Cliente que responde \"vou ver com a esposa\". Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dica rápida: ouviu 'vou ver com a esposa'? Já sugere o café com os dois juntos.",
+    "post": {
+      "frase": "Dica rápida: ouviu 'vou ver com a esposa'? Já sugere o café com os dois juntos.",
+      "detalhe": "Sai dali com dia e hora marcados. 'Depois eu te falo' nunca coube em agenda nenhuma.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-21-story-umbi-v1-1-t9o5PiY7ZUDaVxydwPXi2xuj1T7TjE.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-21-story",
+    "data": "2026-12-21",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Digitar à mão os dados de apólice no sistema. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Expectativa: copiar a apólice num pulo. Realidade: três abas abertas e o CEP errado.",
+    "post": {
+      "frase": "Expectativa: copiar a apólice num pulo. Realidade: três abas abertas e o CEP errado.",
+      "detalhe": "Da próxima vez, me manda o PDF: eu puxo os dados e só gravo depois do seu Confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-21-story-v1-1-19KdNUbJSFf7Im97cDvMZoQe9gQn7o.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-21-story",
+    "data": "2026-12-21",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Dono que faz de tudo um pouco. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Antes de dormir, anote uma tarefa que só você faz e que nem precisava ser você.",
+    "post": {
+      "frase": "Antes de dormir, anote uma tarefa que só você faz e que nem precisava ser você.",
+      "detalhe": "Amanhã, escolha uma delas para ensinar a alguém ou parar de fazer na mão. Uma por semana já ajuda."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-21-story-v1-1-UOGaQqIEJkKbNgE39LCphV6Z93iG14.jpg"
     ],
     "legenda": "",
     "status": "pendente"
