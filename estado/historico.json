@@ -3565,7 +3565,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-21-story-umbi-v1-1-t9o5PiY7ZUDaVxydwPXi2xuj1T7TjE.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3586,7 +3586,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-21-story-v1-1-19KdNUbJSFf7Im97cDvMZoQe9gQn7o.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3604,6 +3604,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-21-story-v1-1-UOGaQqIEJkKbNgE39LCphV6Z93iG14.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-22-story-umbi",
+    "data": "2026-12-22",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Indicações recebidas que se perdem antes do primeiro contato. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "14h, almoço com cliente: ganhou três indicações. 18h: sobrou só 'o Carlos do prédio'.",
+    "post": {
+      "frase": "14h, almoço com cliente: ganhou três indicações. 18h: sobrou só 'o Carlos do prédio'.",
+      "detalhe": "Manda as três num áudio pra mim que eu deixo tudo pronto pra você confirmar. O guardanapo agradece.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-22-story-umbi-v1-1-B7t6Qepe6kHHqSGSYSYpozzJDiCrjK.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-22-story",
+    "data": "2026-12-22",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Fim de mês correndo atrás de proposta. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Vou contar baixinho: no fim do mês eu durmo de quepe, só esperando proposta chegar.",
+    "post": {
+      "frase": "Vou contar baixinho: no fim do mês eu durmo de quepe, só esperando proposta chegar.",
+      "detalhe": "É quando todo 'te mando amanhã' do mês resolve atracar no mesmo dia, e na mesma hora.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-22-story-v1-1-NoMXce7pbmjYXvgzKY31Onc6haab24.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-22-story",
+    "data": "2026-12-22",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Cada pessoa da equipe atendendo clientes num celular diferente. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Meio-dia e meia: o cliente cobra resposta e ninguém lembra em qual celular ele chamou.",
+    "post": {
+      "frase": "Meio-dia e meia: o cliente cobra resposta e ninguém lembra em qual celular ele chamou.",
+      "detalhe": "No Chat da Leme Hub, o WhatsApp da equipe inteira fica num só lugar, cada número na sua aba."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-22-story-v1-1-G2Q9Bhg7k7asTlNuBxh8i4wybVfKBY.jpg"
     ],
     "legenda": "",
     "status": "pendente"
