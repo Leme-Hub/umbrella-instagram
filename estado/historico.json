@@ -3626,7 +3626,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-22-story-umbi-v1-1-B7t6Qepe6kHHqSGSYSYpozzJDiCrjK.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3647,7 +3647,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-22-story-v1-1-NoMXce7pbmjYXvgzKY31Onc6haab24.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3665,6 +3665,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-22-story-v1-1-G2Q9Bhg7k7asTlNuBxh8i4wybVfKBY.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-23-story-umbi",
+    "data": "2026-12-23",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Áudio de cinco minutos do cliente. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Quem nunca botou áudio de cliente em 2x e ainda deu tempo de passar um café?",
+    "post": {
+      "frase": "Quem nunca botou áudio de cliente em 2x e ainda deu tempo de passar um café?",
+      "detalhe": "Já o teu áudio pra mim pode ser curtinho: eu preparo lead e tarefa e você só aperta Confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-23-story-umbi-v1-1-KpqIeufmHAKhjXifeaaoEKXkWNKWS6.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-23-story",
+    "data": "2026-12-23",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Perder a chance de um contato simples com a carteira. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dica de marujo antigo: parabéns de cliente não precisa de pauta, só de ser enviado hoje.",
+    "post": {
+      "frase": "Dica de marujo antigo: parabéns de cliente não precisa de pauta, só de ser enviado hoje.",
+      "detalhe": "Me pergunta quem sopra vela hoje que eu te passo a lista. O resto é com você e seu bom dia.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-23-story-v1-1-Q0a2SpIJb9YLLuZzkVwoVQ6Auxhtry.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-23-story",
+    "data": "2026-12-23",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Grupo de WhatsApp da equipe. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Quem nunca subiu o grupo da equipe por minutos caçando o endereço que alguém mandou?",
+    "post": {
+      "frase": "Quem nunca subiu o grupo da equipe por minutos caçando o endereço que alguém mandou?",
+      "detalhe": "Informação importante merece um lugar fixo, e não uma rolagem sem fim entre as mensagens."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-23-story-v1-1-C5Uvjm95LBO0YTKBMcjFpTEVC8uKtH.jpg"
     ],
     "legenda": "",
     "status": "pendente"
