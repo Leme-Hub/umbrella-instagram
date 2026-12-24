@@ -3687,7 +3687,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-23-story-umbi-v1-1-KpqIeufmHAKhjXifeaaoEKXkWNKWS6.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3708,7 +3708,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-23-story-v1-1-Q0a2SpIJb9YLLuZzkVwoVQ6Auxhtry.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3726,6 +3726,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-23-story-v1-1-C5Uvjm95LBO0YTKBMcjFpTEVC8uKtH.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-24-story-umbi",
+    "data": "2026-12-24",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Digitar à mão os dados de apólice no sistema. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Digitar apólice à mão é assistir jogo de tênis: PDF, sistema, PDF, sistema...",
+    "post": {
+      "frase": "Digitar apólice à mão é assistir jogo de tênis: PDF, sistema, PDF, sistema...",
+      "detalhe": "No último set, o número da apólice saiu com um dígito trocado e o pescoço pediu substituição.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-24-story-umbi-v1-1-Vnp1QaWhrw4JopmwIW6IGPFmfxMHlp.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-24-story",
+    "data": "2026-12-24",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Café, trânsito e a primeira visita do dia. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Marginal parada, 7h52: ensaiando a apresentação pro retrovisor, que nem piscou.",
+    "post": {
+      "frase": "Marginal parada, 7h52: ensaiando a apresentação pro retrovisor, que nem piscou.",
+      "detalhe": "O café esfriou no porta-copo, mas a plateia saiu convencida. Agora é torcer pro cliente ser igual.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-24-story-v1-1-sTl3MDeT32XuoEDfjbMktd7zgYq1xj.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-24-story",
+    "data": "2026-12-24",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Orçamento enviado e cliente que some sem resposta. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Flagra: escrever cinco vezes o 'e aí, conseguiu ver o orçamento?' e apagar tudo.",
+    "post": {
+      "frase": "Flagra: escrever cinco vezes o 'e aí, conseguiu ver o orçamento?' e apagar tudo.",
+      "detalhe": "Cobrar retorno sem parecer insistente é uma arte que ninguém ensina pra quem abre empresa."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-24-story-v1-1-lKx0V6pvdkty6gVJRGudKC83OpLwTb.jpg"
     ],
     "legenda": "",
     "status": "pendente"
