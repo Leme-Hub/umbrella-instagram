@@ -3809,7 +3809,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-25-story-umbi-v1-1-QtLFade1NRa6SKsTtC0aiCJxCC5rKm.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3830,7 +3830,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-25-story-v1-1-xPSHPtXSUMUFJ7P0V7Jf6kogF6T68t.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3848,6 +3848,46 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-25-story-v1-1-7BuyYvZ9MgteqAzhXiZI0k5sLXsmVH.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-26-story-umbi",
+    "data": "2026-12-26",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Leads que esfriam porque ninguém viu que pararam. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Expectativa: lead te chama dizendo 'bora fechar'. Realidade: virou picolé no freezer.",
+    "post": {
+      "frase": "Expectativa: lead te chama dizendo 'bora fechar'. Realidade: virou picolé no freezer.",
+      "detalhe": "Pergunta pra mim quem tá parado que te passo a lista na hora. Descongelar ainda é contigo.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-26-story-umbi-v1-1-CZZ4bzRhiQdq4xgj82PFrk2yY2LUcl.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-26-story",
+    "data": "2026-12-26",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Recepção de academia ou studio ainda no papel e na planilha. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Expectativa: aluno chega e vai treinar. Realidade: fila na recepção procurando a ficha.",
+    "post": {
+      "frase": "Expectativa: aluno chega e vai treinar. Realidade: fila na recepção procurando a ficha.",
+      "detalhe": "Com check-in por QR Code no Wellness, a recepção fica livre para o bom dia, não para o caderno."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-26-story-v1-1-f0PA3ykesoLVhX2tQ5azz3pJziVj4K.jpg"
     ],
     "legenda": "",
     "status": "pendente"
