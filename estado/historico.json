@@ -3870,7 +3870,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-26-story-umbi-v1-1-CZZ4bzRhiQdq4xgj82PFrk2yY2LUcl.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3888,6 +3888,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-26-story-v1-1-f0PA3ykesoLVhX2tQ5azz3pJziVj4K.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-27-story-umbi",
+    "data": "2026-12-27",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Fim de mês correndo atrás de proposta. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Vou contar um segredo: dia 28 eu mando 'oi, sumido' até pra quem me respondeu ontem.",
+    "post": {
+      "frase": "Vou contar um segredo: dia 28 eu mando 'oi, sumido' até pra quem me respondeu ontem.",
+      "detalhe": "No dia 31 o 'oi, sumido' vira 'conseguiu dar uma olhadinha na proposta?' com três exclamações.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-27-story-umbi-v1-1-oZkQN5wvHcg7xrzNQyAXyQgyl86tBk.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-27-story",
+    "data": "2026-12-27",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Documentos de cliente espalhados pelo celular. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Responde de cabeça: o RG daquele cliente tá na galeria, no e-mail ou no print do print?",
+    "post": {
+      "frase": "Responde de cabeça: o RG daquele cliente tá na galeria, no e-mail ou no print do print?",
+      "detalhe": "Meu palpite: entre a foto do almoço e um meme do grupo. Me manda que, no seu ok, eu anexo na ficha.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-27-story-v1-1-Xi9yE7PpU9IyS6oeXHqYyqUtwHRmSE.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-27-story",
+    "data": "2026-12-27",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Aquela tarefa que todo mundo acha que é do outro. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Admitimos: temos um fraco por empresa onde cada tarefa tem nome e sobrenome.",
+    "post": {
+      "frase": "Admitimos: temos um fraco por empresa onde cada tarefa tem nome e sobrenome.",
+      "detalhe": "Porque o famoso 'alguém responde aquele cliente' costuma virar ninguém respondendo até sexta."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-27-story-v1-1-3Cpqa8LTevBMo9Y68ec1v0MHkERjqa.jpg"
     ],
     "legenda": "",
     "status": "pendente"
