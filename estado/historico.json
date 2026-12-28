@@ -3910,7 +3910,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-27-story-umbi-v1-1-oZkQN5wvHcg7xrzNQyAXyQgyl86tBk.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3931,7 +3931,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-27-story-v1-1-Xi9yE7PpU9IyS6oeXHqYyqUtwHRmSE.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3949,6 +3949,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-27-story-v1-1-3Cpqa8LTevBMo9Y68ec1v0MHkERjqa.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-28-story-umbi",
+    "data": "2026-12-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Perder a chance de um contato simples com a carteira. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Anota aí: cliente da carteira lembra do parabéns no dia, não do textão de fim de ano.",
+    "post": {
+      "frase": "Anota aí: cliente da carteira lembra do parabéns no dia, não do textão de fim de ano.",
+      "detalhe": "Me pergunta quem faz aniversário que eu te passo a lista. O bolo fica por sua conta.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-28-story-umbi-v1-1-wqhXWThAwupoIAlXJtkAlwZkscKLqz.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-28-story",
+    "data": "2026-12-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Registrar o que foi combinado logo depois da reunião. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Plano ao sair da reunião: anotar tudo no carro. Plano real: buzina, semáforo e já era.",
+    "post": {
+      "frase": "Plano ao sair da reunião: anotar tudo no carro. Plano real: buzina, semáforo e já era.",
+      "detalhe": "Um áudio curtinho pra mim ainda no estacionamento e eu deixo lead e tarefa esperando seu Confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-28-story-v1-1-KVwR61NG6ahUuIywdy1G4TEqL5J2Gj.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-28-story",
+    "data": "2026-12-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Sistema pronto que obriga a empresa a mudar o próprio processo. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Conselho de bolso: desenhe como sua equipe trabalha antes de escolher qualquer sistema.",
+    "post": {
+      "frase": "Conselho de bolso: desenhe como sua equipe trabalha antes de escolher qualquer sistema.",
+      "detalhe": "Com esse desenho na mão, fica fácil ver quando é o sistema que precisa se ajustar, não vocês."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-28-story-v1-1-K1D5M3Dn7oFqIgm9EmjVn1fYQY7NTz.jpg"
     ],
     "legenda": "",
     "status": "pendente"
