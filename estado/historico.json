@@ -3971,7 +3971,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-28-story-umbi-v1-1-wqhXWThAwupoIAlXJtkAlwZkscKLqz.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3992,7 +3992,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-28-story-v1-1-KVwR61NG6ahUuIywdy1G4TEqL5J2Gj.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -4010,6 +4010,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-28-story-v1-1-K1D5M3Dn7oFqIgm9EmjVn1fYQY7NTz.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-29-story-umbi",
+    "data": "2026-12-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Café, trânsito e a primeira visita do dia. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Trânsito das 8h: café no porta-copo e o pitch ensaiado três vezes pro retrovisor.",
+    "post": {
+      "frase": "Trânsito das 8h: café no porta-copo e o pitch ensaiado três vezes pro retrovisor.",
+      "detalhe": "Chega na primeira visita com a fala decorada e uma mancha de café bem no peito.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-29-story-umbi-v1-1-ZvH9HzKddGZCGvBF3rA5mX5vKSGTDT.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-29-story",
+    "data": "2026-12-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Segunda-feira e a meta do mês. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Casa de máquinas aberta: toda segunda reescrevo a meta do mês com letra mais caprichada.",
+    "post": {
+      "frase": "Casa de máquinas aberta: toda segunda reescrevo a meta do mês com letra mais caprichada.",
+      "detalhe": "A meta segue igualzinha, mas olha, a caligrafia tá navegando de vento em popa.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-29-story-v1-1-jjoUAMqZ72ke4uoxo3wGtC7am8VbXF.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-29-story",
+    "data": "2026-12-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Cliente que pede \"só um ajustezinho\". Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dois minutos para as seis e chega no WhatsApp: 'é só um ajustezinho, coisa rápida'.",
+    "post": {
+      "frase": "Dois minutos para as seis e chega no WhatsApp: 'é só um ajustezinho, coisa rápida'.",
+      "detalhe": "Todo dono de negócio sabe que esse 'zinho' costuma chegar com cara de hora extra."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-29-story-v1-1-4XEzSwMea5iwHePr9LmjgHVj5sz4ds.jpg"
     ],
     "legenda": "",
     "status": "pendente"
