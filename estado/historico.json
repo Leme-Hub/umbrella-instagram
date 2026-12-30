@@ -4032,7 +4032,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-29-story-umbi-v1-1-ZvH9HzKddGZCGvBF3rA5mX5vKSGTDT.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -4053,7 +4053,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-29-story-v1-1-jjoUAMqZ72ke4uoxo3wGtC7am8VbXF.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -4071,6 +4071,27 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-29-story-v1-1-4XEzSwMea5iwHePr9LmjgHVj5sz4ds.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-30-story",
+    "data": "2026-12-30",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Clientes com parcela em atraso que ninguém acompanha de perto. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Conselho de proa: parcela atrasada não se resolve sozinha, ela só espera alguém lembrar.",
+    "post": {
+      "frase": "Conselho de proa: parcela atrasada não se resolve sozinha, ela só espera alguém lembrar.",
+      "detalhe": "Na tela de Atrasos dá pra mandar a turma toda pro funil de uma vez, sem card repetido.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-30-story-v1-1-vnlaz7dtTjrYczYRT54zO7Jm3l2XEe.jpg"
     ],
     "legenda": "",
     "status": "pendente"
