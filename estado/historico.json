@@ -4094,6 +4094,67 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-30-story-v1-1-vnlaz7dtTjrYczYRT54zO7Jm3l2XEe.jpg"
     ],
     "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-31-story-umbi",
+    "data": "2026-12-31",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Marcar reunião entre um compromisso e outro e esquecer de lançar. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Corretor tem duas agendas: a do celular e a da cabeça. Só a segunda sabe da quinta.",
+    "post": {
+      "frase": "Corretor tem duas agendas: a do celular e a da cabeça. Só a segunda sabe da quinta.",
+      "detalhe": "E a da cabeça não manda lembrete. Me fala 'marca aí' que eu jogo na tua agenda de verdade.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-31-story-umbi-v1-1-XCiq3SOFXnT2mS652zcCqatwD4kkPU.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-31-story",
+    "data": "2026-12-31",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Cliente que responde \"vou ver com a esposa\". Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Diário de bordo, 22h15: o 'vou ver com a esposa' das 10h ainda aberto na tela.",
+    "post": {
+      "frase": "Diário de bordo, 22h15: o 'vou ver com a esposa' das 10h ainda aberto na tela.",
+      "detalhe": "Já relemos juntos umas quatro vezes. Essa maré só vira amanhã, com retorno marcado e café passado.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-31-story-v1-1-1mrwjKboUK1QdbYfIFAALPkIygJg8M.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-31-story",
+    "data": "2026-12-31",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Ferramentas que não conversam entre si e geram retrabalho. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Esporte oficial do escritório: copiar de um sistema, colar no outro e conferir de novo.",
+    "post": {
+      "frase": "Esporte oficial do escritório: copiar de um sistema, colar no outro e conferir de novo.",
+      "detalhe": "Quando as ferramentas conversam entre si, a informação passa sozinha e a equipe cuida do que importa."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-31-story-v1-1-Wb2rgW8GwAvOiZzntYlOEd0LTrEiSV.jpg"
+    ],
+    "legenda": "",
     "status": "pendente"
   }
 ]
