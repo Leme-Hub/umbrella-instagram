@@ -4114,7 +4114,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-31-story-umbi-v1-1-XCiq3SOFXnT2mS652zcCqatwD4kkPU.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -4135,7 +4135,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-31-story-v1-1-1mrwjKboUK1QdbYfIFAALPkIygJg8M.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -4153,6 +4153,47 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-31-story-v1-1-Wb2rgW8GwAvOiZzntYlOEd0LTrEiSV.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2027-01-01-story",
+    "data": "2027-01-01",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Indicações recebidas que se perdem antes do primeiro contato. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Jura que nunca: a indicação do churrasco foi parar entre 'pão, leite e detergente'?",
+    "post": {
+      "frase": "Jura que nunca: a indicação do churrasco foi parar entre 'pão, leite e detergente'?",
+      "detalhe": "Uma semana depois, sobrou só 'amigo do cunhado, acho' e um telefone faltando um dígito.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2027-01-01-story-v1-1-ivbT1cWQhyF6Gui0L3w8laVk5mlk3d.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2027-01-01-story",
+    "data": "2027-01-01",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Clube de benefícios ou associação controlando sócios na mão. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Vale responder só pra você: o sócio do plano básico tem direito a quê, mesmo?",
+    "post": {
+      "frase": "Vale responder só pra você: o sócio do plano básico tem direito a quê, mesmo?",
+      "detalhe": "Quando isso mora num caderno ou na cabeça de alguém, cada atendimento vira uma consulta demorada."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2027-01-01-story-v1-1-fo7bbsmKzCO4HLs7BcrI9wcCL62Itt.jpg"
     ],
     "legenda": "",
     "status": "pendente"
